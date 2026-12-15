@@ -22,13 +22,10 @@ Proficient in Agile and Scrum methodologies, applying a Shift Left approach to b
 
 ## 🧪 Featured QA Projects
 
-These two repositories are my primary, most complete QA work — start here:
+- **[ISTQB CTFL — Study With Me](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me)** · [Live study website](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/) — lessons, 35 original practice questions, a progress tracker, and QA documentation. I am preparing for the CTFL exam; I am not certified yet.
+- **[YumYum Mobile Nutrition App QA](https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA)** — independent iOS QA case study with a subscription test plan, test cases, exploratory testing, five bug reports, and regression cases.
 
-- **[Mobile-Nutrition-App-QA](https://github.com/aysuismayil/Mobile-Nutrition-App-QA)** — real, ongoing hands-on mobile QA: requirements review, exploratory testing, 4 filed defects, regression test cases, and a full Test Plan / Test Strategy / Testing Approach written from that work.
-- **[careconnect-qa-platform](https://github.com/aysuismayil/careconnect-qa-platform)** — full-cycle QA on a two-sided marketplace app: requirements review with worked examples, ~90 structured test cases, API/DB/accessibility testing, and 6 detailed bug reports.
-
-Also see **[testmind-ai](https://github.com/aysuismayil/testmind-ai)** — a smaller QA-tooling project (AI-assisted QA documentation, built with Next.js/TypeScript/Jest/CI).
-
+[Explore my QA portfolio](https://aysuismayil.github.io/).
 
 ## My Articles
 - [Personal Portfolio with my Skills](https://aysuismayil.github.io/)
