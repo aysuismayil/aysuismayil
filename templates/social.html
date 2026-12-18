@@ -1,0 +1,58 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Aurora · Social preview studio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter&family=JetBrains+Mono&family=Fraunces:ital,wght@1,400&display=swap');
+*{box-sizing:border-box}
+body{margin:0;background:#070b18;color:#f8fafc;font:20px Inter,sans-serif}
+main{position:relative;width:1280px;height:640px;padding:74px 72px;overflow:hidden;background:radial-gradient(ellipse at 82% 55%,#31275f 0,transparent 47%),radial-gradient(ellipse at 5% 0,#251e47,transparent 44%)}
+h1{font:700 88px/1 'Space Grotesk',sans-serif;letter-spacing:-4px;margin:78px 0 34px}
+em{display:block;font:italic 92px/1.12 Fraunces,serif;letter-spacing:-3px;background:linear-gradient(110deg,#bea6ff,#75eaff 55%,#ffc2ea);background-clip:text;color:transparent;width:fit-content}
+header,footer{font:23px 'JetBrains Mono',monospace;color:#82ecff;letter-spacing:2px}
+footer{position:absolute;bottom:59px;left:72px;right:72px;display:flex;justify-content:space-between;border-top:1px solid #ffffff30;padding-top:25px;color:#c0c9df;letter-spacing:0;font-size:20px}
+p{color:#c0c9df;font-size:28px;margin:0}
+svg{position:absolute;top:23px;right:20px;width:500px;height:500px}
+aside{padding:22px}button,select,input{font:16px sans-serif;padding:9px;margin:4px}
+</style>
+<main>
+<header></header><h1><span></span><em></em></h1><p></p>
+<svg viewBox="-250 -250 500 500" fill="none">
+<defs><linearGradient id="aurora" x2="1" y2=".7"><stop stop-color="#bea6ff"/><stop offset=".47" stop-color="#75eaff"/><stop offset=".81" stop-color="#ffc2ea"/><stop offset="1" stop-color="#bea6ff"/></linearGradient></defs><g></g></svg>
+<footer>Aysu Ismayilzada <span>QA Engineer · GenAI Analyst</span></footer>
+</main>
+<aside><select></select><button onclick="save()">Save SVG</button> Edit any text above. For a PNG, capture the main element at 1280 × 640.</aside>
+<script>
+const cards=[
+ ['01  /  WEB + MOBILE','Caregiver','Marketplace','API checks, test cases and release reviews'],
+ ['02  /  GENAI','TestMind','AI','From requirements to test scenarios'],
+ ['03  /  LEARNING','ISTQB CTFL','Study With Me','Chapter lessons, quizzes and progress tracking'],
+ ['04  /  iOS','Baby Food','Tracker','Subscription testing on a real iPhone'],
+ ['05  /  QA RESOURCES','QA','Documentation','Templates, examples and checklists'],
+ ['06  /  TEST DESIGN','Thermostat','Controller','Boundary values and state transitions']
+]
+const labels=[...document.querySelectorAll('header,h1 span,em,p')],sel=document.querySelector('select')
+labels.forEach(el=>el.contentEditable=true)
+cards.forEach((c,i)=>sel.add(new Option(c[1]+' '+c[2],i)))
+function show(i){
+ sel.value=i
+ labels.forEach((el,n)=>el.textContent=cards[i][n])
+ const g=document.querySelector('svg g')
+ g.innerHTML=''
+ for(let j=0;j<70;j++){
+  let a=j/69, tilt=a*[130,235,90,155,115,210][i]+i*28
+  let w=145+46*Math.sin(a*3.14),h=75+25*Math.cos(a*6.28)
+  let y=(a-.5)*[100,45,115,82,115,0][i]
+  let r=[55,120,18,84,12,120][i]
+  g.innerHTML+='<rect transform="translate(0 '+y+') rotate('+tilt+')" x="'+(-w)+'" y="'+(-h)+'" width="'+(w*2)+'" height="'+(h*2)+'" rx="'+r+'" stroke="url(#aurora)" stroke-width="1.75" opacity="'+(.34+.65*a)+'"/>'
+ }
+}
+sel.onchange=()=>show(+sel.value)
+show(0)
+function save(){
+ const t=labels.map(el=>el.textContent.replaceAll('&','&amp;').replaceAll('<','&lt;'))
+ const data='<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640"><rect width="100%" height="100%" fill="#070b18"/><g transform="translate(1010 273)">'+document.querySelector('svg').innerHTML+'</g><g x="72" fill="#f8fafc" font-family="Space Grotesk, sans-serif"><text x="72" y="98" font-size="23" fill="#82ecff">'+t[0]+'</text><text x="72" y="255" font-size="88" font-weight="700">'+t[1]+'</text><text x="72" y="355" font-family="Fraunces,serif" font-size="92" font-style="italic" fill="url(#aurora)">'+t[2]+'</text><text x="72" y="440" font-size="28">'+t[3]+'</text><text x="72" y="580" font-size="23">Aysu Ismayilzada · QA Engineer · GenAI Analyst</text></g></svg>'
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([data],{type:'image/svg+xml'}))
+ a.download='social.svg';a.click()
+}
+</script>
