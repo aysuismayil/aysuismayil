@@ -10,10 +10,10 @@
 Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile products. I ask questions early, turn unclear requirements into test cases, and write bug reports that help teams reproduce problems. I also review AI responses and share my [ISTQB CTFL study notes](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/).
 
 <p align="center">
-  <a href="https://aysuismayil.github.io/"><img src="assets/portfolio.svg" height="37" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/aysu-ismayilzada-6668582a5/"><img src="assets/linkedin.svg" height="37" alt="LinkedIn"></a>
-  <a href="mailto:aysu.ismayil86@gmail.com"><img src="assets/email.svg" height="37" alt="Email"></a>
-  <a href="mailto:aysu.ismayil86@gmail.com?subject=QA%20resume%20request"><img src="assets/resume.svg" height="37" alt="Request my resume by email"></a>
+  <a href="https://aysuismayil.github.io/"><img src="assets/portfolio.svg" height="43" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aysu-ismayilzada-6668582a5/"><img src="assets/linkedin.svg" height="43" alt="LinkedIn"></a>
+  <a href="mailto:aysu.ismayil86@gmail.com"><img src="assets/email.svg" height="43" alt="Email"></a>
+  <a href="mailto:aysu.ismayil86@gmail.com?subject=QA%20resume%20request"><img src="assets/resume.svg" height="43" alt="Request my resume by email"></a>
 </p>
 
 ## Featured projects
@@ -40,12 +40,12 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 ## What I do
 
 <p align="center">
-  <img src="assets/skill0.svg" width="178" alt="Manual testing">
-  <img src="assets/skill1.svg" width="178" alt="Test cases">
-  <img src="assets/skill2.svg" width="178" alt="Bug reports">
-  <img src="assets/skill3.svg" width="178" alt="API testing">
-  <img src="assets/skill4.svg" width="178" alt="Jira">
-  <img src="assets/skill5.svg" width="178" alt="GenAI evaluation">
+  <img src="assets/skill0.svg" width="174" alt="Manual testing">
+  <img src="assets/skill1.svg" width="174" alt="Test cases">
+  <img src="assets/skill2.svg" width="174" alt="Bug reports">
+  <img src="assets/skill3.svg" width="174" alt="API testing">
+  <img src="assets/skill4.svg" width="174" alt="Jira">
+  <img src="assets/skill5.svg" width="174" alt="GenAI evaluation">
 </p>
 
 ## Tech & tools

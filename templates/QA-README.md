@@ -3,8 +3,8 @@
 
 # [Feature] · [Platform] QA
 
-![Testing](https://img.shields.io/badge/Testing-Manual-82ecff?style=for-the-badge)
-![Scope](https://img.shields.io/badge/Scope-Regression-bea6ff?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Testing-Manual-DEDEDA?style=for-the-badge)
+![Scope](https://img.shields.io/badge/Scope-Regression-BDBDBB?style=for-the-badge)
 
 [What the product does.] I tested [feature] because [specific user risk]. My role was [scope]. This is [independent work / training / anonymized work].
 

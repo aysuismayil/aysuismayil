@@ -1,4 +1,4 @@
-name: Aurora profile images
+name: Silver Motion profile images
 on:
   schedule:
     - cron: '37 9 * * *'
@@ -10,7 +10,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: aurora-profile
+  group: silver-motion-profile
   cancel-in-progress: false
 
 jobs:
@@ -29,8 +29,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#432284&color_dots=#e6eaf3,#bea6ff,#5ccadc,#6656bb,#b43989
-            dist/snake-dark.svg?color_snake=#ffc2ea&color_dots=#202840,#6856aa,#bea6ff,#75eaff,#ffc2ea
+            dist/snake.svg?color_snake=#191A1B&color_dots=#E9E9E7,#BDBDBB,#898A8C,#555659,#303134
+            dist/snake-dark.svg?color_snake=#FFFFFF&color_dots=#28292B,#505153,#86878B,#BDBDBB,#E1E1DE
       - name: Draw the 3D graph and cards
         env:
           GH_TOKEN: ${{ github.token }}

@@ -24,10 +24,10 @@ def grid(svg):
 
 
 def chart(points):
-    colors = ['#202840', '#6856aa', '#bea6ff', '#75eaff', '#ffc2ea']
+    colors = ['#28292B', '#505153', '#BDBDBB', '#D9D9D6', '#F7F6F2']
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 310" width="990" height="310">',
              '<title>Contribution levels by week, oldest on the left</title>',
-             '<rect width="990" height="310" fill="#070b18" rx="22"/>']
+             '<rect width="990" height="310" fill="#18191B" rx="22"/>']
     for (w, d), level in sorted(points.items(), key=lambda item: (item[0][1],item[0][0])):
         x, y = 132 + 15*w - 15*d, 184 - 2*w + d*10
         h = 3 + level * 16
@@ -35,7 +35,7 @@ def chart(points):
                      f'<path d="M-14 2l14 6v{h}l-14 -6z" opacity=".72"/>'
                      f'<path d="M0 8l14 -10v{h}l-14 10z" opacity=".42"/>'
                      '<path d="M-14 2L0 -8 14 -2 0 8Z"/></g>')
-    parts.append('<g fill="#c0c9df" font-family="monospace" font-size="19"><text x="28" y="43">52 WEEKS</text><text x="710" y="280">Less</text><text x="910" y="280">More</text></g>')
+    parts.append('<g fill="#D5D5D3" font-family="monospace" font-size="19"><text x="28" y="43">52 WEEKS</text><text x="710" y="280">Less</text><text x="910" y="280">More</text></g>')
     for i,c in enumerate(colors):
         parts.append(f'<rect x="{775+25*i}" y="264" width="18" height="18" rx="4" fill="{c}"/>')
     return ''.join(parts)+'</svg>'
@@ -53,9 +53,9 @@ def stats(points, repos):
         raise ValueError('No public repository data')
     print(len(repos), 'public repos,', days, 'active days, longest streak', longest, top)
     s = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210"><g font-family="Arial,sans-serif" text-anchor="middle">'
-    for i,(label,value,color) in enumerate([('Public repos',len(repos),'#bea6ff'),('Active days',days,'#75eaff'),('Best streak',str(longest)+' days','#ffc2ea')]):
-        s+=f'<g transform="translate({150+i*300} 0)"><rect x="-145" width="290" height="135" rx="18" fill="#070b18"/><text y="61" font-size="46" font-weight="bold" fill="{color}">{value}</text><text y="108" fill="#f8fafc" font-size="31">{label}</text></g>'
-    return s+'<rect x="5" y="145" width="890" height="64" rx="14" fill="#151c32"/><text x="450" y="187" font-size="29" fill="#c0c9df">Top languages  ·  '+escape('  /  '.join(top))+'</text></g></svg>'
+    for i,(label,value,color) in enumerate([('Public repos',len(repos),'#BDBDBB'),('Active days',days,'#D9D9D6'),('Best streak',str(longest)+' days','#F7F6F2')]):
+        s+=f'<g transform="translate({150+i*300} 0)"><rect x="-145" width="290" height="135" rx="18" fill="#18191B"/><text y="61" font-size="46" font-weight="bold" fill="{color}">{value}</text><text y="108" fill="#F6F5F1" font-size="31">{label}</text></g>'
+    return s+'<rect x="5" y="145" width="890" height="64" rx="14" fill="#292A2D"/><text x="450" y="187" font-size="29" fill="#D5D5D3">Top languages  ·  '+escape('  /  '.join(top))+'</text></g></svg>'
 
 
 if __name__=='__main__':

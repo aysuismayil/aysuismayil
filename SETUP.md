@@ -1,4 +1,4 @@
-# Premium Aurora · Review and setup
+# Silver Motion · Review and setup
 
 **DRAFT — please confirm.** All proposed wording, profile settings, project descriptions and graphics are for review. This guide does not change your public settings.
 
@@ -19,7 +19,7 @@
 ### First run
 
 1. Open the profile repository → Settings → Actions → General. Check that Actions and the two actions above are allowed. The workflow asks for its own write permission. Leave the default permission read-only. If the run fails with 403, check repository policies and branch rules for aurora-output. Do not loosen main protections.
-2. After merge, open Actions → Aurora profile images. Watch the first run. To retry, select Run workflow → main → Run workflow. The job skips other branches.
+2. After merge, open Actions → Silver Motion profile images. Watch the first run. To retry, select Run workflow → main → Run workflow. The job skips other branches.
 3. Open aurora-output and inspect stats.svg, graph.svg, snake.svg and snake-dark.svg. Open the profile while signed out. GitHub may cache images for a while.
 4. After 24 hours and the next scheduled time, check the run history. A green run with no new commit is fine if the images did not change. If GitHub pauses the schedule after 60 inactive days, enable it again in Actions.
 
@@ -41,7 +41,7 @@ The order highlights professional QA, AI, independent learning, mobile testing, 
 ## 4. Apply the visuals
 
 1. Download each JPG. In its matching repo, go to Settings → General → Social preview → Edit → Upload an image. Use the full 1280 × 640 frame.
-2. To reuse the design, download [social.html](templates/social.html) and open it locally in Chrome. Choose a design and click text to edit it. Allow Google Fonts to load for the closest match. Save SVG for an editable vector copy. For a screenshot, reset zoom to 100%, inspect the main element, right-click the element in DevTools and choose Capture node screenshot. Export at 1280 × 640 and check the file size before upload. The SVG export uses a simplified layout.
+2. To reuse the design, download [social.html](templates/social.html) and open it locally in Chrome. Choose a design and click text to edit it. Allow Google Fonts to load for the closest match. Choose Save JPG for a 1280 × 640 image, or Save SVG to keep an editable copy. The export may use fallback fonts. Check it before uploading.
 3. Copy [QA-README.md](templates/QA-README.md) into a new project branch, save the project JPG as assets/banner.jpg, fill in real details, update badges and remove any links without matching files. Never share client data, credentials or private screenshots.
 
 ## 5. Profile checklist
