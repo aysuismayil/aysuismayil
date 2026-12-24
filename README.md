@@ -33,7 +33,7 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 </tr>
 <tr>
 <td><a href="https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA"><img src="assets/mobile.jpg" width="100" alt="Baby Food Tracker"></a></td>
-<td><strong><a href="https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA">Baby Food Tracker</a></strong><br>I tested free and premium subscription features on a real iPhone as an independent QA project.<br><a href="https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA/blob/main/test-cases/subscription-test-cases.md">Test cases</a></td>
+<td><strong><a href="https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA">Baby Food Tracker</a></strong><br>I explored an iOS app on a real iPhone, reported 5 bugs, and wrote a test plan and test cases for free and premium subscriptions.<br><a href="https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA/blob/main/test-cases/subscription-test-cases.md">Test cases</a></td>
 </tr>
 </table>
 
