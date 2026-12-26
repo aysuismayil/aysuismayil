@@ -64,12 +64,6 @@ I work in English, Russian, Azerbaijani and Turkish. I'm based in New Jersey and
 
 <img src="https://raw.githubusercontent.com/aysuismayil/aysuismayil/aurora-output/graph.svg" width="100%" alt="3D contribution calendar. Taller columns show more activity.">
 
-<details>
-<summary>Watch the contribution snake</summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aysuismayil/aysuismayil/aurora-output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/aysuismayil/aysuismayil/aurora-output/snake.svg" width="100%" alt="Animated snake moving through my GitHub contribution calendar">
-</picture>
-</details>
+<img src="https://raw.githubusercontent.com/aysuismayil/aysuismayil/aurora-output/snake-dark.svg" width="100%" alt="Animated snake moving through my GitHub contribution calendar">
 
 <a href="https://aysuismayil.github.io/#contact"><img src="assets/footer.svg" width="100%" alt="I help teams find problems early and release better products. Get in touch."></a>
