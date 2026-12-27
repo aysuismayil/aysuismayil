@@ -37,23 +37,42 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 </tr>
 </table>
 
-## What I do
+**[See all my QA projects, with evidence and demos →](PROJECTS.md)**
 
-<img alt="Manual testing" src="https://img.shields.io/badge/Manual%20testing-5B4BFF?style=for-the-badge"> <img alt="Test cases" src="https://img.shields.io/badge/Test%20cases-7A5CFF?style=for-the-badge"> <img alt="Bug reports" src="https://img.shields.io/badge/Bug%20reports-D6336C?style=for-the-badge"> <img alt="API testing" src="https://img.shields.io/badge/API%20testing-E8590C?style=for-the-badge"> <img alt="Mobile testing" src="https://img.shields.io/badge/Mobile%20testing-2B8A3E?style=for-the-badge"> <img alt="GenAI evaluation" src="https://img.shields.io/badge/GenAI%20evaluation-0E8A9E?style=for-the-badge">
+## Skills I use at work
 
-## Tech & tools
+| Area | What I do | Where to see it |
+|---|---|---|
+| **Core testing** | Functional, regression, smoke, sanity, integration, end-to-end, exploratory | [Test cases and suites](https://github.com/aysuismayil/Caregiver-QA-Platform#readme) |
+| **Mobile and web** | iOS and Android testing, cross-browser testing, localization | [Mobile test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/test-cases/06-mobile-test-cases.md) · [iOS bug reports](https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA/tree/main/bug-reports) |
+| **API and data** | REST API testing, SQL checks | [API tests](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/api-testing) · [SQL queries](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/database-validation) |
+| **Accessibility** | Keyboard and screen reader checks, WCAG | [Accessibility test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/accessibility-testing) |
+| **Test design** | Boundary value analysis, equivalence partitioning, state transition testing, risk-based testing | [Boundary checks in search tests](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/test-cases/02-search-filtering-test-cases.md) |
 
-**Testing**
+<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"> <img alt="TestRail" src="https://img.shields.io/badge/TestRail-2E7D4F?style=for-the-badge&logo=testrail&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-C2410C?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-4E8A10?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="Chrome DevTools" src="https://img.shields.io/badge/Chrome%20DevTools-3367D6?style=for-the-badge&logo=googlechrome&logoColor=white"> <img alt="BrowserStack" src="https://img.shields.io/badge/BrowserStack-B45309?style=for-the-badge"> <img alt="Xcode" src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"> <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-2B7A4B?style=for-the-badge&logo=androidstudio&logoColor=white"> <img alt="Samsung Remote Test Lab" src="https://img.shields.io/badge/Samsung%20Remote%20Test%20Lab-1428A0?style=for-the-badge&logo=samsung&logoColor=white"> <img alt="Figma" src="https://img.shields.io/badge/Figma-A8325E?style=for-the-badge&logo=figma&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-C73E1D?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white">
 
-<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"> <img alt="TestRail" src="https://img.shields.io/badge/TestRail-2E7D4F?style=for-the-badge&logo=testrail&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-4E8A10?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="BrowserStack" src="https://img.shields.io/badge/BrowserStack-C2410C?style=for-the-badge"> <img alt="Chrome DevTools" src="https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"> <img alt="Samsung Remote Test Lab" src="https://img.shields.io/badge/Samsung%20Remote%20Test%20Lab-1428A0?style=for-the-badge&logo=samsung&logoColor=white">
+## GenAI
 
-**Code and data**
+I test prompts, review AI answers, and use AI tools for test ideas and drafts. I check the results myself.
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8F5F?style=for-the-badge&logo=supabase&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge">
+<img alt="Generative AI" src="https://img.shields.io/badge/Generative%20AI-5B4BFF?style=for-the-badge"> <img alt="Prompt testing" src="https://img.shields.io/badge/Prompt%20testing-7A5CFF?style=for-the-badge"> <img alt="AI evaluation" src="https://img.shields.io/badge/AI%20evaluation-0E8A9E?style=for-the-badge"> <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0F8A6A?style=for-the-badge"> <img alt="Claude" src="https://img.shields.io/badge/Claude-B4532A?style=for-the-badge"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-7B61FF?style=for-the-badge&logo=googlegemini&logoColor=white">
 
-**AI tools**
+## Used in my personal projects
 
-<img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0F8A6A?style=for-the-badge"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-7B61FF?style=for-the-badge&logo=googlegemini&logoColor=white">
+I use these in [TestMind AI](https://github.com/aysuismayil/testmind-ai) and my [ISTQB study site](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me), with AI help for the code.
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2B8A3E?style=for-the-badge"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-C73E1D?style=for-the-badge&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1565C0?style=for-the-badge"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-8A6D00?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-0E7490?style=for-the-badge&logo=react&logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7C86?style=for-the-badge&logo=tailwindcss&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=for-the-badge&logo=githubactions&logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8F5F?style=for-the-badge&logo=supabase&logoColor=white"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge">
+
+## Learning now
+
+ISTQB CTFL v4.0.1 (not certified yet), including decision tables and error guessing.
+
+<!-- Writing: remove this comment when the profiles are live and have at least one article.
+## Writing
+
+- [Medium](https://medium.com/@YOUR-NAME)
+- [DEV Community](https://dev.to/YOUR-NAME)
+-->
 
 **Languages I speak**
 
