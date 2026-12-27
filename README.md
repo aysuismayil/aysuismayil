@@ -25,7 +25,7 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 </tr>
 <tr>
 <td><a href="https://github.com/aysuismayil/testmind-ai"><img src="assets/testmind.jpg" width="100" alt="TestMind"></a></td>
-<td><strong><a href="https://github.com/aysuismayil/testmind-ai">TestMind AI</a></strong><br>I built a tool that turns user stories and acceptance criteria into draft test scenarios.</td>
+<td><strong><a href="https://github.com/aysuismayil/testmind-ai">TestMind AI</a></strong><br>Two tools for testers: a Bug Report Helper for Jira and a test case generator. The online demo uses templates, not AI.<br><a href="https://aysuismayil.github.io/testmind-ai/">Live demo</a> · <a href="https://aysuismayil.github.io/testmind-ai/bug-report/">Bug Report Helper</a> · <a href="https://github.com/aysuismayil/testmind-ai">Source</a></td>
 </tr>
 <tr>
 <td><a href="https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/"><img src="assets/study.jpg" width="100" alt="Study With Me"></a></td>
