@@ -30,7 +30,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#191A1B&color_dots=#E9E9E7,#BDBDBB,#898A8C,#555659,#303134
-            dist/snake-dark.svg?color_snake=#FFFFFF&color_dots=#28292B,#505153,#86878B,#BDBDBB,#E1E1DE
+            dist/snake-dark.svg?color_snake=#FFC2EA&color_dots=#1E1F4B,#5B4BFF,#9F8BFF,#6FD3FF,#82ECFF
       - name: Draw the 3D graph and cards
         env:
           GH_TOKEN: ${{ github.token }}
@@ -39,7 +39,7 @@ jobs:
           python3 studio/activity.py dist repos.json
       - name: Put the snake on a dark card
         run: |
-          sed -i 's|</style>|</style><rect x="-16" y="-32" width="880" height="192" rx="20" fill="#18191B"/>|' dist/snake-dark.svg
+          sed -i 's|</style>|</style><rect x="-16" y="-32" width="880" height="192" rx="20" fill="#0F1230"/>|' dist/snake-dark.svg
           grep -q 'rx="20"' dist/snake-dark.svg
       - name: Open the image branch
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
