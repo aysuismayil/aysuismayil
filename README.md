@@ -10,10 +10,10 @@
 Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile products. I ask questions early, turn unclear requirements into test cases, and write bug reports that help teams reproduce problems. I also review AI responses and share my [ISTQB CTFL study notes](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/).
 
 <p align="center">
-  <a href="https://aysuismayil.github.io/"><img src="assets/portfolio.svg" height="43" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/aysu-ismayilzada-6668582a5/"><img src="assets/linkedin.svg" height="43" alt="LinkedIn"></a>
-  <a href="mailto:aysu.ismayil86@gmail.com"><img src="assets/email.svg" height="43" alt="Email"></a>
-  <a href="mailto:aysu.ismayil86@gmail.com?subject=QA%20resume%20request"><img src="assets/resume.svg" height="43" alt="Request my resume by email"></a>
+  <a href="https://aysuismayil.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5B4BFF?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/aysu-ismayilzada-6668582a5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:aysu.ismayil86@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:aysu.ismayil86@gmail.com?subject=QA%20resume%20request"><img alt="Request resume" src="https://img.shields.io/badge/Request%20resume-0E8A9E?style=for-the-badge"></a>
 </p>
 
 ## Featured projects
@@ -39,24 +39,27 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 
 ## What I do
 
-<p align="center">
-  <img src="assets/skill0.svg" width="174" alt="Manual testing">
-  <img src="assets/skill1.svg" width="174" alt="Test cases">
-  <img src="assets/skill2.svg" width="174" alt="Bug reports">
-  <img src="assets/skill3.svg" width="174" alt="API testing">
-  <img src="assets/skill4.svg" width="174" alt="Jira">
-  <img src="assets/skill5.svg" width="174" alt="GenAI evaluation">
-</p>
+<img alt="Manual testing" src="https://img.shields.io/badge/Manual%20testing-5B4BFF?style=for-the-badge"> <img alt="Test cases" src="https://img.shields.io/badge/Test%20cases-7A5CFF?style=for-the-badge"> <img alt="Bug reports" src="https://img.shields.io/badge/Bug%20reports-D6336C?style=for-the-badge"> <img alt="API testing" src="https://img.shields.io/badge/API%20testing-E8590C?style=for-the-badge"> <img alt="Mobile testing" src="https://img.shields.io/badge/Mobile%20testing-2B8A3E?style=for-the-badge"> <img alt="GenAI evaluation" src="https://img.shields.io/badge/GenAI%20evaluation-0E8A9E?style=for-the-badge">
 
 ## Tech & tools
 
-<img src="assets/jira.svg" alt="Jira" height="31"> <img src="assets/testrail.svg" alt="TestRail" height="31"> <img src="assets/postman.svg" alt="Postman" height="31"> <img src="assets/swagger.svg" alt="Swagger" height="31"> <img src="assets/chrome-devtools.svg" alt="Chrome DevTools" height="31"> <img src="assets/samsung-remote-test-lab.svg" alt="Samsung Remote Test Lab" height="31">
+**Testing**
 
-<img src="assets/sql.svg" alt="SQL" height="31"> <img src="assets/git.svg" alt="Git" height="31"> <img src="assets/github.svg" alt="GitHub" height="31"> <img src="assets/vs-code.svg" alt="VS Code" height="31"> <img src="assets/python.svg" alt="Python" height="31"> <img src="assets/supabase.svg" alt="Supabase" height="31">
+<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"> <img alt="TestRail" src="https://img.shields.io/badge/TestRail-2E7D4F?style=for-the-badge&logo=testrail&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-4E8A10?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="BrowserStack" src="https://img.shields.io/badge/BrowserStack-C2410C?style=for-the-badge"> <img alt="Chrome DevTools" src="https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"> <img alt="Samsung Remote Test Lab" src="https://img.shields.io/badge/Samsung%20Remote%20Test%20Lab-1428A0?style=for-the-badge&logo=samsung&logoColor=white">
 
-<img src="assets/chatgpt.svg" alt="ChatGPT" height="31"> <img src="assets/gemini.svg" alt="Gemini" height="31">
+**Code and data**
 
-I work in English, Russian, Azerbaijani and Turkish. I'm based in New Jersey and interested in QA and AI evaluation roles.
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8F5F?style=for-the-badge&logo=supabase&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge">
+
+**AI tools**
+
+<img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0F8A6A?style=for-the-badge"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-7B61FF?style=for-the-badge&logo=googlegemini&logoColor=white">
+
+**Languages I speak**
+
+<img alt="English" src="https://img.shields.io/badge/English-1D4ED8?style=for-the-badge"> <img alt="Russian" src="https://img.shields.io/badge/Russian-B91C1C?style=for-the-badge"> <img alt="Azerbaijani" src="https://img.shields.io/badge/Azerbaijani-0E7490?style=for-the-badge"> <img alt="Turkish" src="https://img.shields.io/badge/Turkish-C81E1E?style=for-the-badge">
+
+I'm based in New Jersey and interested in QA and AI evaluation roles.
 
 ## GitHub activity
 

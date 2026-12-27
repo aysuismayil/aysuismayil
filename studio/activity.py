@@ -24,10 +24,10 @@ def grid(svg):
 
 
 def chart(points):
-    colors = ['#28292B', '#505153', '#BDBDBB', '#D9D9D6', '#F7F6F2']
+    colors = ['#1E1F4B', '#5B4BFF', '#9F8BFF', '#82ECFF', '#FFC2EA']
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 310" width="990" height="310">',
              '<title>Contribution levels by week, oldest on the left</title>',
-             '<rect width="990" height="310" fill="#18191B" rx="22"/>']
+             '<rect width="990" height="310" fill="#0F1230" rx="22"/>']
     for (w, d), level in sorted(points.items(), key=lambda item: (item[0][1],item[0][0])):
         x, y = 132 + 15*w - 15*d, 184 - 2*w + d*10
         h = 3 + level * 16
@@ -53,9 +53,9 @@ def stats(points, repos):
         raise ValueError('No public repository data')
     print(len(repos), 'public repos,', days, 'active days, longest streak', longest, top)
     s = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210"><g font-family="Arial,sans-serif" text-anchor="middle">'
-    for i,(label,value,color) in enumerate([('Public repos',len(repos),'#BDBDBB'),('Active days',days,'#D9D9D6'),('Best streak',str(longest)+' days','#F7F6F2')]):
-        s+=f'<g transform="translate({150+i*300} 0)"><rect x="-145" width="290" height="135" rx="18" fill="#18191B"/><text y="61" font-size="46" font-weight="bold" fill="{color}">{value}</text><text y="108" fill="#F6F5F1" font-size="31">{label}</text></g>'
-    return s+'<rect x="5" y="145" width="890" height="64" rx="14" fill="#292A2D"/><text x="450" y="187" font-size="29" fill="#D5D5D3">Top languages  ·  '+escape('  /  '.join(top))+'</text></g></svg>'
+    for i,(label,value,color) in enumerate([('Public repos',len(repos),'#BEA6FF'),('Active days',days,'#82ECFF'),('Best streak',str(longest)+' days','#FFC2EA')]):
+        s+=f'<g transform="translate({150+i*300} 0)"><rect x="-145" width="290" height="135" rx="18" fill="#0F1230"/><text y="61" font-size="46" font-weight="bold" fill="{color}">{value}</text><text y="108" fill="#F6F5F1" font-size="31">{label}</text></g>'
+    return s+'<rect x="5" y="145" width="890" height="64" rx="14" fill="#1C1650"/><text x="450" y="187" font-size="29" fill="#D5D5D3">Top languages  ·  '+escape('  /  '.join(top))+'</text></g></svg>'
 
 
 if __name__=='__main__':
