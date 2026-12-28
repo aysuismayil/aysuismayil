@@ -5,7 +5,7 @@
 ## 1. Review before merging
 
 1. Open the branch on GitHub. Read the rendered README. Check your name, role, claims, contact details and all four projects. The resume button starts an email and shares no file. Your email address is public, as in the original README.
-2. Check the six JPGs under [previews](previews/). These are for link sharing. GitHub chooses the layout of pinned cards. The README uses separate thumbnails.
+2. Check the five JPGs under [previews](previews/). These are for link sharing. GitHub chooses the layout of pinned cards. The README uses separate thumbnails.
 3. Only after approval, open the PR, choose **Ready for review**, then **Squash and merge**. Use a short message such as “Refresh QA profile and daily graphics”. Check the full message before confirming. To cancel before merging, close the PR. To undo a merge, use Revert on the merged PR and review the new PR.
 
 ## 2. Daily graphics
@@ -23,9 +23,9 @@
 3. Open aurora-output and inspect stats.svg, graph.svg, snake.svg and snake-dark.svg. Open the profile while signed out. GitHub may cache images for a while.
 4. After 24 hours and the next scheduled time, check the run history. A green run with no new commit is fine if the images did not change. If GitHub pauses the schedule after 60 inactive days, enable it again in Actions.
 
-## 3. Pin these six in order
+## 3. Pin these five in order
 
-In your profile, choose Customize your pins, select the six repositories and save. Drag to reorder. For each repo, open the gear next to About, set its description, website and topics, then save. For projects without a verified live demo the website below is the portfolio or the project README.
+In your profile, choose Customize your pins, select the five repositories and save. Drag to reorder. For each repo, open the gear next to About, set its description, website and topics, then save. For projects without a verified live demo the website below is the portfolio or the project README.
 
 | Repo and social image | Description · DRAFT — please confirm | Topics | Website |
 |---|---|---|---|
@@ -34,9 +34,8 @@ In your profile, choose Customize your pins, select the six repositories and sav
 | [ISTQB-CTFL-Study-With-Me](previews/study.jpg) | My ISTQB CTFL study site with chapter lessons, original quizzes, explanations and progress tracking. | istqb, ctfl, software-testing, quiz, supabase | [Study site](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/) |
 | [YumYum-Mobile-Nutrition-App-QA](previews/mobile.jpg) | Independent iPhone testing of a baby food tracker, with subscription test cases, bug reports and regression checks. | ios, mobile-testing, manual-testing, regression-testing | [Portfolio](https://aysuismayil.github.io/#projects) |
 | [QA-Testing-Documentation](previews/docs.jpg) | QA templates, worked examples and checklists for a demo booking app. | test-planning, test-cases, bug-reporting, quality-assurance | [Documentation](https://github.com/aysuismayil/QA-Testing-Documentation#readme) |
-| [thermostat-testdome-QA](previews/thermostat.jpg) | Thermostat test design using boundary values, equivalence partitions and state transitions. | test-design, boundary-value-analysis, black-box-testing | [Examples](https://github.com/aysuismayil/thermostat-testdome-QA#readme) |
 
-The order highlights professional QA, AI, independent learning, mobile testing, documentation and test design. No private repo needs to become public.
+The order highlights professional QA, AI, independent learning, mobile testing and documentation. No private repo needs to become public.
 
 ## 4. Apply the visuals
 
