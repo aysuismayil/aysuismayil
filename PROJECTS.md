@@ -1,6 +1,6 @@
 # QA projects
 
-A directory of my public QA work. Numbers were checked on December 26, 2026.
+A directory of my public QA work. Numbers were checked on December 27, 2026.
 
 ## From my work experience
 
@@ -49,6 +49,7 @@ A free study site with lessons and quizzes. I am preparing for the exam and I am
 | **Live** | [Study site](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/) |
 | **Technologies** | JavaScript, HTML, CSS, Python, Playwright, Supabase |
 | **Content** | 3 of 6 chapters, 120 original practice questions, 32 of 64 learning objectives |
+| **Review** | Compared with the official syllabus. An independent coach review is pending |
 | **Evidence** | [Test plan, test cases and execution report](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/tree/main/qa-docs) · [Automated tests](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me/tree/main/tests) |
 
 ### [QA Testing Documentation](https://github.com/aysuismayil/QA-Testing-Documentation)
@@ -58,11 +59,12 @@ Templates, checklists and filled-in examples for one made-up booking app, from r
 | | |
 |---|---|
 | **Start here** | [Bug report template](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/07-bug-reporting/bug-report-template.md) · [Test plan template](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/01-test-planning/test-plan-template.md) · [Smoke checklist](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/smoke-testing-checklist.md) |
+| **New checklists** | [Mobile testing](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/mobile-testing-checklist.md) · [API negative testing](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/api-negative-testing-checklist.md) · [GenAI response evaluation](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/genai-response-evaluation-checklist.md), also as CSV files |
 
 ## Open source
 
 | Project | What I sent | Status |
 |---|---|---|
-| [remote-control](https://github.com/gaurav09x/remote-control/pull/38) | Corrected test numbers and outdated lines in the testing docs, with AI help disclosed | Waiting for review |
+| [remote-control](https://github.com/gaurav09x/remote-control) | Corrected the Python test count in the README and the changelog entry. I also proposed fixes for outdated lines in the testing docs. AI help was disclosed | [PR #38](https://github.com/gaurav09x/remote-control/pull/38) is closed. The owner merged my remaining changes through [PR #44](https://github.com/gaurav09x/remote-control/pull/44) |
 
 [← Back to my profile](https://github.com/aysuismayil)
