@@ -39,40 +39,46 @@ Hi, I'm **Aysu**. I have **5+ years of QA experience** testing web and mobile pr
 
 **[See all my QA projects, with evidence and demos →](PROJECTS.md)**
 
-## Skills I use at work
+## Professional skills
 
-| Area | What I do | Where to see it |
+Skills from my work experience.
+
+| Category | Skills | Examples |
 |---|---|---|
-| **Core testing** | Functional, regression, smoke, sanity, integration, end-to-end, exploratory | [Test cases and suites](https://github.com/aysuismayil/Caregiver-QA-Platform#readme) |
-| **Mobile and web** | iOS and Android testing, cross-browser testing, localization | [Mobile test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/test-cases/06-mobile-test-cases.md) · [iOS bug reports](https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA/tree/main/bug-reports) |
-| **API and data** | REST API testing, SQL checks | [API tests](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/api-testing) · [SQL queries](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/database-validation) |
-| **Accessibility** | Keyboard and screen reader checks, WCAG | [Accessibility test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/accessibility-testing) |
-| **Test design** | Boundary value analysis, equivalence partitioning, state transition testing, risk-based testing | [Boundary checks in search tests](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/test-cases/02-search-filtering-test-cases.md) |
+| **QA Engineering** | Functional, regression, smoke, sanity, integration, end-to-end and exploratory testing | [Test cases and suites](https://github.com/aysuismayil/Caregiver-QA-Platform#readme) |
+| **Testing Methodologies and Test Techniques** | Agile/Scrum, shift-left testing, risk-based testing, boundary value analysis, equivalence partitioning, state transition testing | [Test plan and strategy](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/docs/01-test-plan-and-strategy.md) |
+| **Test Documentation** | Test plans, test scenarios, test cases, checklists, bug reports, traceability | [Documentation library](https://github.com/aysuismayil/QA-Testing-Documentation#readme) |
+| **API & Database Testing** | REST API testing, positive and negative cases, SQL data checks | [API tests](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/api-testing) · [SQL queries](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/database-validation) |
+| **Mobile & Web Testing** | iOS, Android and web testing, cross-browser testing, localization testing | [Mobile test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/blob/main/test-cases/06-mobile-test-cases.md) · [iOS bug reports](https://github.com/aysuismayil/YumYum-Mobile-Nutrition-App-QA/tree/main/bug-reports) |
+| **Accessibility Testing** | WCAG checks, keyboard and screen reader testing | [Accessibility test cases](https://github.com/aysuismayil/Caregiver-QA-Platform/tree/main/accessibility-testing) |
 
-<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"> <img alt="TestRail" src="https://img.shields.io/badge/TestRail-2E7D4F?style=for-the-badge&logo=testrail&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-C2410C?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-4E8A10?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="Chrome DevTools" src="https://img.shields.io/badge/Chrome%20DevTools-3367D6?style=for-the-badge&logo=googlechrome&logoColor=white"> <img alt="BrowserStack" src="https://img.shields.io/badge/BrowserStack-B45309?style=for-the-badge"> <img alt="Xcode" src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"> <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-2B7A4B?style=for-the-badge&logo=androidstudio&logoColor=white"> <img alt="Samsung Remote Test Lab" src="https://img.shields.io/badge/Samsung%20Remote%20Test%20Lab-1428A0?style=for-the-badge&logo=samsung&logoColor=white"> <img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-0B6FA4?style=for-the-badge"> <img alt="Figma" src="https://img.shields.io/badge/Figma-A8325E?style=for-the-badge&logo=figma&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-C73E1D?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white">
+### QA Tools & Technologies
 
-## GenAI
+<img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"> <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"> <img alt="TestRail" src="https://img.shields.io/badge/TestRail-2E7D4F?style=for-the-badge&logo=testrail&logoColor=white"> <img alt="Postman" src="https://img.shields.io/badge/Postman-C2410C?style=for-the-badge&logo=postman&logoColor=white"> <img alt="Swagger" src="https://img.shields.io/badge/Swagger-4E8A10?style=for-the-badge&logo=swagger&logoColor=white"> <img alt="Chrome DevTools" src="https://img.shields.io/badge/Chrome%20DevTools-3367D6?style=for-the-badge&logo=googlechrome&logoColor=white"> <img alt="BrowserStack" src="https://img.shields.io/badge/BrowserStack-B45309?style=for-the-badge"> <img alt="Xcode" src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white"> <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-2B7A4B?style=for-the-badge&logo=androidstudio&logoColor=white"> <img alt="Samsung Remote Test Lab" src="https://img.shields.io/badge/Samsung%20Remote%20Test%20Lab-1428A0?style=for-the-badge&logo=samsung&logoColor=white"> <img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-0B6FA4?style=for-the-badge"> <img alt="Miro" src="https://img.shields.io/badge/Miro-9A6700?style=for-the-badge&logo=miro&logoColor=white"> <img alt="Figma" src="https://img.shields.io/badge/Figma-A8325E?style=for-the-badge&logo=figma&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-C73E1D?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white">
 
-I test prompts, review AI answers, and use AI tools for test ideas and drafts. I check the results myself.
+### AI & Generative AI
+
+I test prompts, evaluate AI responses, and use AI tools for test ideas and drafts. I check the results myself.
 
 <img alt="Generative AI" src="https://img.shields.io/badge/Generative%20AI-5B4BFF?style=for-the-badge"> <img alt="LLM testing" src="https://img.shields.io/badge/LLM%20testing-4637D6?style=for-the-badge"> <img alt="Prompt testing" src="https://img.shields.io/badge/Prompt%20testing-7A5CFF?style=for-the-badge"> <img alt="AI evaluation" src="https://img.shields.io/badge/AI%20evaluation-0E8A9E?style=for-the-badge"> <img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0F8A6A?style=for-the-badge"> <img alt="Claude" src="https://img.shields.io/badge/Claude-B4532A?style=for-the-badge"> <img alt="Gemini" src="https://img.shields.io/badge/Gemini-7B61FF?style=for-the-badge&logo=googlegemini&logoColor=white">
 
-## Used in my personal projects
+## Personal projects
 
-I use these in [TestMind AI](https://github.com/aysuismayil/testmind-ai) and my [ISTQB study site](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me), with AI help for the code.
+### Programming & Web Technologies
+
+I use these technologies in [TestMind AI](https://github.com/aysuismayil/testmind-ai) and my [ISTQB study site](https://github.com/aysuismayil/ISTQB-CTFL-Study-With-Me). Both use AI-assisted development: I define the requirements and review the results, and AI tools help to write the code and the tests.
 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2B8A3E?style=for-the-badge"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-C73E1D?style=for-the-badge&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1565C0?style=for-the-badge"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-8A6D00?style=for-the-badge&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-0E7490?style=for-the-badge&logo=react&logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0E7C86?style=for-the-badge&logo=tailwindcss&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=for-the-badge&logo=githubactions&logoColor=white"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1F8F5F?style=for-the-badge&logo=supabase&logoColor=white"> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge">
 
-## Learning now
+## Continuous Learning
 
-ISTQB CTFL v4.0.1 (not certified yet), including decision tables and error guessing.
+I am preparing for ISTQB CTFL v4.0.1 and I am not certified yet. Current topics: decision tables, error guessing and test automation with Playwright.
 
-<!-- Writing: remove this comment when the profiles are live and have at least one article.
-## Writing
+## Writing & Community
 
-- [Medium](https://medium.com/@YOUR-NAME)
-- [DEV Community](https://dev.to/YOUR-NAME)
--->
+- **Free QA resources:** [mobile testing](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/mobile-testing-checklist.md), [API negative testing](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/api-negative-testing-checklist.md) and [GenAI response evaluation](https://github.com/aysuismayil/QA-Testing-Documentation/blob/main/06-checklists/genai-response-evaluation-checklist.md) checklists
+- **Open source:** my documentation fix is part of [remote-control](https://github.com/gaurav09x/remote-control/pull/44)
+- **Study with me:** [free ISTQB practice questions](https://aysuismayil.github.io/ISTQB-CTFL-Study-With-Me/)
 
 **Languages I speak**
 
